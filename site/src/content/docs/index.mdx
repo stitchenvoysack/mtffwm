@@ -1,0 +1,54 @@
+---
+title: A live data grid for GPUI
+description: A live GPUI data grid for gpui-kit applications, with real-time rows by key from any thread and sorting, filtering, grouping and trees in the background.
+template: splash
+hero:
+  title: gpui-kit-grid
+  tagline: 'A live data grid for gpui-kit (GPUI) applications: hundreds of thousands of rows, thousands of updates per second from any thread, change highlight, sorting, filtering, grouping and trees in the background.'
+  actions:
+    - text: Get started
+      link: /start/
+      icon: right-arrow
+    - text: Examples
+      link: /examples/
+      variant: secondary
+    - text: API reference
+      link: /api/
+      variant: secondary
+    - text: Repository
+      link: https://github.com/GigLaboCom/gpui-kit-grid
+      variant: minimal
+      icon: github
+---
+
+import KeyNumbers from '../../components/KeyNumbers.astro';
+import LandingDemo from '../../components/LandingDemo.astro';
+import ProductGrid from '../../components/ProductGrid.astro';
+
+<LandingDemo />
+
+<KeyNumbers />
+
+## Try it
+
+Add the grid to a gpui-kit application from crates.io, with the gpui-kit release it is built against ([Getting started](/start/)):
+
+```toml frame="none"
+[dependencies]
+gpui-kit = "0.13"
+gpui-kit-grid = "3"
+```
+
+Or run the quick start example from a checkout of the repository: a window with 1000 trades that a producer thread keeps updating, sorted by price.
+
+```sh frame="none" wrap
+cargo run --release -p gpui-kit-grid --example quickstart
+```
+
+Its code is in [`crates/grid/examples/quickstart.rs`](https://github.com/GigLaboCom/gpui-kit-grid/blob/main/crates/grid/examples/quickstart.rs).
+
+## More from GigLabo
+
+gpui-kit-grid is built at [GigLabo](https://giglabo.com/agency), a studio for custom software, web apps and AI. [All products →](/products/)
+
+<ProductGrid compact />
